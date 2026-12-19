@@ -1,0 +1,7 @@
+streamlit>=1.50,<2
+google-genai>=2.0,<4
+pydantic>=2.7,<3
+python-dotenv>=1.0,<2
+reportlab>=4.0,<6
+pytest>=8,<10
+pypdf>=5,<8

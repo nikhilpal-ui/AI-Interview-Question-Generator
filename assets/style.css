@@ -1,0 +1,44 @@
+/* Purple, blue and white theme */
+.stApp { background: #f7f7ff; }
+.block-container { max-width: 1100px; padding-top: 3.5rem; }
+
+[data-testid="stSidebar"] { background: linear-gradient(180deg, #3b1d99 0%, #1e40af 100%); }
+[data-testid="stSidebar"] * { color: #ffffff !important; }
+[data-testid="stSidebar"] code { background: rgba(255,255,255,0.15); }
+[data-testid="stSidebarNav"] a:hover,
+[data-testid="stSidebarNav"] a[aria-current="page"] { background: rgba(255,255,255,0.18); }
+
+.hero {
+    background: linear-gradient(120deg, #5b2bd9, #2563eb);
+    border-radius: 18px; padding: 1.4rem 1.8rem; margin-bottom: 1.2rem;
+    box-shadow: 0 8px 24px rgba(91, 43, 217, 0.25);
+}
+.hero h1 { color: #fff; font-size: 1.8rem; margin: 0; padding: 0; }
+.hero p { color: #e8e6ff; margin: 0.4rem 0 0; }
+
+.stat {
+    background: #fff; border-radius: 14px; padding: 1.1rem; text-align: center;
+    border-top: 4px solid #5b2bd9; box-shadow: 0 3px 12px rgba(30, 27, 75, 0.08);
+    margin-bottom: 0.8rem;
+}
+.stat-value { font-size: 1.9rem; font-weight: 700; color: #3b1d99; }
+.stat-label { font-size: 0.85rem; color: #55577a; }
+
+.badge {
+    display: inline-block; background: #eeeafe; color: #3b1d99; border-radius: 999px;
+    padding: 0.15rem 0.7rem; margin: 0 0.35rem 0.35rem 0; font-size: 0.8rem; font-weight: 600;
+}
+.score {
+    background: #e8f0ff; border-left: 5px solid #2563eb; border-radius: 8px;
+    padding: 0.7rem 1rem; margin-bottom: 0.8rem; color: #1e1b4b;
+}
+
+[data-testid="stExpander"], [data-testid="stVerticalBlockBorderWrapper"] { border-radius: 14px; }
+[data-testid="stExpander"] details { background: #fff; border-radius: 14px; }
+.stButton button, .stDownloadButton button { border-radius: 10px; font-weight: 600; }
+
+@media (max-width: 640px) {
+    .block-container { padding-left: 0.8rem; padding-right: 0.8rem; }
+    .hero { padding: 1rem; }
+    .hero h1 { font-size: 1.3rem; }
+}
